@@ -1,0 +1,140 @@
+{
+  "csv": [
+    {
+      "inserted": 2,
+      "duplicates": 1,
+      "rejected": [
+        {
+          "line": 5,
+          "reason": "invalid date"
+        },
+        {
+          "line": 6,
+          "reason": "conflict in batch"
+        },
+        {
+          "line": 7,
+          "reason": "conflict in batch"
+        },
+        {
+          "line": 8,
+          "reason": "invalid amount_cents"
+        }
+      ],
+      "stored": 2,
+      "cents": 7500
+    },
+    {
+      "inserted": 0,
+      "duplicates": 3,
+      "rejected": [
+        {
+          "line": 5,
+          "reason": "invalid date"
+        },
+        {
+          "line": 6,
+          "reason": "conflict in batch"
+        },
+        {
+          "line": 7,
+          "reason": "conflict in batch"
+        },
+        {
+          "line": 8,
+          "reason": "invalid amount_cents"
+        }
+      ],
+      "stored": 2,
+      "cents": 7500
+    }
+  ],
+  "orders": {
+    "reads": [
+      [
+        "start",
+        200
+      ],
+      [
+        "page-2",
+        429
+      ],
+      [
+        "page-2",
+        200
+      ],
+      [
+        "page-3",
+        200
+      ]
+    ],
+    "resume": "page-2",
+    "waits": [
+      3
+    ],
+    "pages": [
+      {
+        "cursor": "start",
+        "added": 2,
+        "repeats": 0
+      },
+      {
+        "cursor": "page-2",
+        "added": 1,
+        "repeats": 1
+      },
+      {
+        "cursor": "page-3",
+        "added": 1,
+        "repeats": 0
+      }
+    ],
+    "orders": 4,
+    "cents": 8200,
+    "additional_pages": 0
+  },
+  "stock": {
+    "updates": [
+      [
+        1,
+        9,
+        "Baseline"
+      ],
+      [
+        2,
+        4,
+        "Low stock"
+      ],
+      [
+        2,
+        4,
+        "Replay"
+      ],
+      [
+        3,
+        2,
+        "Quiet"
+      ],
+      [
+        4,
+        11,
+        "Restocked"
+      ]
+    ],
+    "messages": [
+      {
+        "chat_id": "demo",
+        "text": "Low stock | P-17 | 4 units"
+      },
+      {
+        "chat_id": "demo",
+        "text": "Restocked | P-17 | 11 units"
+      }
+    ],
+    "outcomes": [
+      "Review",
+      "Confirmed",
+      "Idle"
+    ]
+  }
+}
